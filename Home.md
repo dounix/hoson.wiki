@@ -1,0 +1,1 @@
+XP600 Dual head DTF printer
